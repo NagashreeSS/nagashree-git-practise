@@ -9,6 +9,20 @@ pipeline{
                 '''
             }
         }
+        stage('Check Files') {
+         steps {
+            sh '''
+            echo "Current Directory:"
+            pwd
+
+            echo "Available Files:"
+            ls -la
+
+            echo "Checking sample1.sh:"
+            find . -name sample1.sh
+        '''
+    }
+}
         stage('Test'){
             steps{
                sh'''
