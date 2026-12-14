@@ -13,6 +13,8 @@ pipeline{
             steps{
                sh'''
                 echo "this is test stage"
+                chmod 777 sample1.sh
+                ./sample1.sh
                 '''
             }
         }
