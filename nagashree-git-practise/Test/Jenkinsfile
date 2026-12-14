@@ -9,26 +9,13 @@ pipeline{
                 '''
             }
         }
-        stage('Check Files') {
-         steps {
-            sh '''
-            echo "Current Directory:"
-            pwd
-
-            echo "Available Files:"
-            ls -la
-
-            echo "Checking sample1.sh:"
-            find . -name sample1.sh
-        '''
-    }
-}
+        
         stage('Test'){
             steps{
                sh'''
                 echo "this is test stage"
-                chmod 777 sample1.sh
-                ./sample1.sh
+                chmod 777 nagashree-git-practise/Test/sample1.sh
+                ./nagashree-git-practise/Test/sample1.sh
                 '''
             }
         }
