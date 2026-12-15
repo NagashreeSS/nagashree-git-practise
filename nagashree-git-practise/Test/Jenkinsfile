@@ -1,6 +1,6 @@
 pipeline{
     agent {
-        label 'dev'
+        label 'prod'
     }
 
     stages{
